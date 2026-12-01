@@ -4,6 +4,7 @@ import "../globals.css";
 
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import WhatsAppButton from "@/components/WhatsAppButton";
 import SmoothScroll from "../lenis-provider";
 
 const geistSans = Geist({
@@ -80,7 +81,7 @@ export default function RootLayout({
     logo: "https://www.medicosmoformulations.com/Logoblack.png",
     image: "https://www.medicosmoformulations.com/Logoblack.png",
     email: "info@medicosmoformulations.com",
-    telephone: "+91 93075 31652",
+    telephone: "+91 9307531652",
     address: {
       "@type": "PostalAddress",
       streetAddress:
@@ -111,6 +112,7 @@ export default function RootLayout({
           {children}
           <Footer />
         </SmoothScroll>
+        <WhatsAppButton />
       </body>
     </html>
   );
