@@ -4,6 +4,7 @@ import "../globals.css";
 
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import WhatsAppButton from "@/components/WhatsAppButton";
 import SmoothScroll from "../lenis-provider";
 
 const geistSans = Geist({
@@ -111,6 +112,7 @@ export default function RootLayout({
           {children}
           <Footer />
         </SmoothScroll>
+        <WhatsAppButton />
       </body>
     </html>
   );

@@ -6,9 +6,11 @@ import {
   FacebookLogoIcon,
   InstagramLogoIcon,
   LinkedinLogoIcon,
+  WhatsappLogoIcon,
   List,
   X,
 } from "@phosphor-icons/react";
+import { WHATSAPP_URL } from "@/config/whatsapp";
 
 const menuItems = [
   { label: "Home", href: "/" },
@@ -67,12 +69,12 @@ export default function Navbar() {
             {/* RIGHT - SOCIALS (desktop) + HAMBURGER (mobile) */}
             <div className="flex items-center gap-2">
               {/* Desktop socials - hidden on mobile, flex on md+ */}
-              <div className="hidden md:flex items-center gap-3">
+              <div className="hidden md:flex items-center md:gap-2 lg:gap-3">
                 <Link
                   href="https://www.instagram.com/mfpl__?igsh=dXY5NDV1ZXcwdWM1"
                   target="_blank"
                   aria-label="Instagram"
-                  className="glass-icon hover:opacity-80 transition-opacity"
+                  className="glass-icon hover:opacity-80 transition-opacity shrink-0"
                 >
                   <InstagramLogoIcon weight="fill" size={22} />
                 </Link>
@@ -81,7 +83,7 @@ export default function Navbar() {
                   href="https://www.facebook.com/profile.php?id=61585006272529"
                   target="_blank"
                   aria-label="Facebook"
-                  className="glass-icon hover:opacity-80 transition-opacity"
+                  className="glass-icon hover:opacity-80 transition-opacity shrink-0"
                 >
                   <FacebookLogoIcon weight="fill" size={22} />
                 </Link>
@@ -90,9 +92,19 @@ export default function Navbar() {
                   href="https://www.linkedin.com/company/medicosmo-formulations-private-limited"
                   target="_blank"
                   aria-label="LinkedIn"
-                  className="glass-icon hover:opacity-80 transition-opacity"
+                  className="glass-icon hover:opacity-80 transition-opacity shrink-0"
                 >
                   <LinkedinLogoIcon weight="fill" size={22} />
+                </Link>
+
+                <Link
+                  href={WHATSAPP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="WhatsApp"
+                  className="glass-icon hover:opacity-80 transition-opacity shrink-0"
+                >
+                  <WhatsappLogoIcon weight="fill" size={22} />
                 </Link>
               </div>
 
