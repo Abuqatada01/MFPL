@@ -124,7 +124,9 @@ export default function Footer() {
 
           <p>
             <span className="font-bold text-[15px] text-white">Mobile :</span>{" "}
-            +91 93075 31652
+            <a href="tel:+919307531652" className="hover:underline">
+              +91 9307531652
+            </a>
             <br />
             <span className="font-bold text-[15px] text-white">
               Email :

@@ -1,4 +1,4 @@
-export const WHATSAPP_NUMBER = "918097700550";
+export const WHATSAPP_NUMBER = "919307531652";
 
 export const WHATSAPP_DEFAULT_MESSAGE =
   "Hello Medicosmo, I would like to know more about your cosmetic manufacturing and private label services.";

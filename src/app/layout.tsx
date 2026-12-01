@@ -81,7 +81,7 @@ export default function RootLayout({
     logo: "https://www.medicosmoformulations.com/Logoblack.png",
     image: "https://www.medicosmoformulations.com/Logoblack.png",
     email: "info@medicosmoformulations.com",
-    telephone: "+91 93075 31652",
+    telephone: "+91 9307531652",
     address: {
       "@type": "PostalAddress",
       streetAddress:

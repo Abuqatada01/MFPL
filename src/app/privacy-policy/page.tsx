@@ -41,7 +41,10 @@ export default function PrivacyPolicyPage() {
               <p className="mt-2">
                 <strong>Email:</strong> info@medicosmoformulations.com
                 <br />
-                <strong>Phone:</strong> +91 92050 94789
+                <strong>Phone:</strong>{" "}
+                <a href="tel:+919307531652" className="hover:underline">
+                  +91 9307531652
+                </a>
               </p>
             </PolicyBlock>
 
